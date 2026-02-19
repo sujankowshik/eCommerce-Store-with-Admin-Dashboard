@@ -4,25 +4,25 @@ import { Card, CardContent } from "@/components/ui/card"
 const categories = [
   {
     name: "Electronics",
-    image: "/placeholder.svg?height=200&width=300&text=Electronics",
+    image: "/images/category-electronics.jpg",
     href: "/categories/electronics",
     count: 1234,
   },
   {
     name: "Clothing",
-    image: "/placeholder.svg?height=200&width=300&text=Clothing",
+    image: "/images/category-clothing.jpg",
     href: "/categories/clothing",
     count: 2567,
   },
   {
     name: "Home & Garden",
-    image: "/placeholder.svg?height=200&width=300&text=Home+Garden",
+    image: "/images/category-home.jpg",
     href: "/categories/home-garden",
     count: 890,
   },
   {
     name: "Sports",
-    image: "/placeholder.svg?height=200&width=300&text=Sports",
+    image: "/images/category-home.jpg",
     href: "/categories/sports",
     count: 456,
   },

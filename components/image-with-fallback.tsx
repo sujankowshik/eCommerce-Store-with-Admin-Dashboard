@@ -18,11 +18,10 @@ export function ImageWithFallback({ src, alt, fallbackSrc, className = "", width
   const handleError = () => {
     if (!hasError) {
       setHasError(true)
-      const fallback =
-        fallbackSrc || `/placeholder.svg?height=${height || 300}&width=${width || 300}&text=${encodeURIComponent(alt)}`
+      const fallback = fallbackSrc || `/images/placeholder.jpg`
       setImgSrc(fallback)
     }
   }
 
-  return <img src={imgSrc || "/placeholder.svg"} alt={alt} className={className} onError={handleError} loading="lazy" />
+  return <img src={imgSrc} alt={alt} className={className} onError={handleError} loading="lazy" crossOrigin="anonymous" />
 }

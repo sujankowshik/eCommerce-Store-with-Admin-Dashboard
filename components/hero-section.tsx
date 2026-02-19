@@ -59,7 +59,7 @@ export function HeroSection() {
           <div className="relative">
             <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-secondary/20 p-8">
               <img
-                src="/placeholder.svg?height=500&width=500&text=Shopping+Experience"
+                src="/images/hero-banner.jpg"
                 alt="Shopping Experience"
                 className="w-full h-full object-cover rounded-xl"
               />
